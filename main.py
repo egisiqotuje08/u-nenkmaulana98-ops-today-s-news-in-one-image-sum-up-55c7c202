@@ -5,7 +5,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from render import render
+from render_std import render
 
 OUT = "/output/entry.png"
 
@@ -13,8 +13,8 @@ OUT = "/output/entry.png"
 def run():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     page = render()
-    page.save(OUT, "PNG", optimize=True)
-    print(f"wrote {OUT} {os.path.getsize(OUT)} bytes {page.size}")
+    n = page.save_png(OUT)
+    print(f"wrote {OUT} {n} bytes {page.w}x{page.h}")
 
 
 if __name__ == "__main__":
