@@ -1,11 +1,11 @@
 # Today's News in One Image — Monday 7 December 2026
 
-[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/egisiqotuje08/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202?utm_source=github&utm_medium=badge&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
-[![rank](https://make.fun/badge/rank/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/egisiqotuje08/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/leaderboard?utm_source=github&utm_medium=badge&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
-[![reward](https://make.fun/badge/reward/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/egisiqotuje08/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/leaderboard?utm_source=github&utm_medium=badge&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
+[![make.fun · u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/egisiqotuje08/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/egisiqotuje08/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
 
 One 1024×1024 newspaper front page summing up the world news of Monday
-7 December 2026: 37 stories — 15 drawn cards (Gaza strike kills Hamas
+7 December 2026: 29 stories — 15 drawn cards (Gaza strike kills Hamas
 military chief Nafiz Sobaih, Russian bombs on Zaporizhzhia homes and the
 Dnipro dam, Barrick halts Reko Diq after a 2,000 kg car bomb, Le Pen
 meets Meloni in Rome, 120 held in a Colombo scam-centre raid, Verstappen
