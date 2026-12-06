@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Entry program: writes /output/entry.png (Monday 7 December 2026 front page)."""
+"""Entry point: renders the Monday 7 December 2026 front page to /output/entry.png."""
 import os
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from render import render
 
+OUT = "/output/entry.png"
 
-def main():
-    out = "/output/entry.png"
-    os.makedirs("/output", exist_ok=True)
-    img = render("a")
-    img.save(out, "PNG", optimize=True)
-    print(f"wrote {out} {os.path.getsize(out)} bytes {img.size}")
+
+def run():
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    page = render()
+    page.save(OUT, "PNG", optimize=True)
+    print(f"wrote {OUT} {os.path.getsize(OUT)} bytes {page.size}")
 
 
 if __name__ == "__main__":
-    main()
+    run()
